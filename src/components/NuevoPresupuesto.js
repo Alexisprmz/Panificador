@@ -4,7 +4,7 @@ import { View, Text, TextInput, Pressable, StyleSheet } from 'react-native';
 const NuevoPresupuesto = ({ presupuesto, setPresupuesto, handleNuevoPresupuesto }) => {
   return (
     <View style={styles.contenedor}>
-      <Text style={styles.label}>Agregar Presupuesto</Text>
+      <Text style={styles.label}>Definir Presupuesto</Text>
       
       <TextInput
         style={styles.input}
@@ -16,7 +16,7 @@ const NuevoPresupuesto = ({ presupuesto, setPresupuesto, handleNuevoPresupuesto 
       />
       
       <Pressable style={styles.boton} onPress={handleNuevoPresupuesto}>
-        <Text style={styles.btnText}>Presupuesto</Text>
+        <Text style={styles.btnText}>AGREGAR PRESUPUESTO</Text>
       </Pressable>
     </View>
   );
@@ -26,22 +26,22 @@ const styles = StyleSheet.create({
   contenedor: { 
     paddingHorizontal: 20,
     backgroundColor: '#FFF',
-    borderRadius: 10,
+    borderRadius: 18, 
     paddingVertical: 40,
-    marginHorizontal: 20,
-    marginTop: 30,
+    marginHorizontal: 15,
+    marginTop: -30, 
     shadowColor: '#000',
-    shadowOffset: { width: 0, height: 4 },
+    shadowOffset: { width: 0, height: 6 },
     shadowOpacity: 0.1,
-    shadowRadius: 5,
-    elevation: 5 
+    shadowRadius: 10,
+    elevation: 8 
   },
   label: {
     textAlign: 'center',
-    fontSize: 35,
-    color: "#3b82f6",
+    fontSize: 28,
+    color: "#64748B", 
     marginBottom: 10,
-    fontWeight: 'bold'
+    fontWeight: 'normal'
   },
   input: {
     backgroundColor: '#F5F5F5',
@@ -49,11 +49,11 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     textAlign: "center",
     marginTop: 20,
-    fontSize: 16,
+    fontSize: 18,
   },
   boton: {
     marginTop: 30,
-    backgroundColor: '#1048A4',
+    backgroundColor: '#1048A4', 
     padding: 15,
     borderRadius: 10
   },
